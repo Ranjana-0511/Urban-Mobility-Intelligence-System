@@ -1,0 +1,63 @@
+===========================================================================
+CHENNAI URBAN MOBILITY - EXECUTIVE BUSINESS INTELLIGENCE REPORT
+===========================================================================
+
+1. METRO PERFORMANCE
+-------------------------------------------------------
+ Year  Average_Monthly_Ridership  Total_Annual_Ridership  Highest_Monthly_Ridership  Lowest_Monthly_Ridership  Recorded_Months  Average_Growth_Percent
+ 2023               7.930074e+06                71370670                    8590212                   6719510                9                     NaN
+ 2024               8.766670e+06               105200039                    9552680                   8087712               12               10.549655
+ 2025               9.338104e+06               112057251                   10468732                   8665803               12                6.518260
+ 2026               9.450925e+06                56705550                   10184419                   8965047                6                1.208176
+
+2. MTC OPERATIONAL PERFORMANCE
+-------------------------------------------------------
+                  Metric  Initial_Value  Latest_Value  Absolute_Change  Percentage_Change
+  % OF FLEET UTILIZATION          40.08         83.77            43.69         109.006986
+          % OF OCCUPANCY          41.12         77.34            36.22          88.083658
+         KM EFFICIENCY %          51.09         87.77            36.68          71.794872
+             TOTAL FLEET        3476.00       4060.00           584.00          16.800921
+PASSENGER/DAY (IN LAKHS)          11.32         34.00            22.68         200.353357
+      AVERAGE AGE OF BUS           7.08          5.07            -2.01         -28.389831
+              BREAKDOWNS          49.00         34.00           -15.00         -30.612245
+   NEW BUSES PUT ON ROAD           0.00       1347.00          1347.00                NaN
+
+3. ROAD SAFETY INSIGHTS
+-------------------------------------------------------
+              Year  Total_Accidents  Fatal_Accidents  Fatal_Killed  Grievous_Injury_Accidents  Minor_Injury_Accidents  Non_Injury_Accidents  Fatality_Rate_Per_100_Accidents  Fatal_Accident_Share_Percent
+count    28.000000        28.000000        28.000000     28.000000                  28.000000               28.000000             28.000000                        28.000000                     28.000000
+mean   2011.500000      5903.178571       822.285714    852.285714                1352.714286             3227.071429            500.928571                        14.391486                     13.863707
+std       8.225975      1867.861385       314.198081    316.705712                1289.611766             1679.513905            361.446469                         2.804888                      2.830538
+min    1998.000000      3453.000000       461.000000    474.000000                  58.000000              919.000000            136.000000                        11.051241                     10.776545
+25%    2004.750000      4580.500000       557.500000    571.500000                 215.750000             1735.000000            201.250000                        12.152742                     11.705585
+50%    2011.500000      5184.500000       735.000000    805.000000                1220.500000             3389.000000            367.000000                        13.854076                     12.636013
+75%    2018.250000      7367.500000      1089.000000   1116.000000                1992.000000             4195.500000            774.250000                        15.304737                     14.854558
+max    2025.000000      9710.000000      1367.000000   1401.000000                4332.000000             6858.000000           1602.000000                        20.751708                     20.182232
+
+4. MOBILITY PERFORMANCE SCORECARD
+-------------------------------------------------------
+     Domain                     Indicator      Value          Unit Reporting_Period
+      Metro Latest Monthly Passenger Flow 9639066.00    Passengers         Jun 2026
+        MTC                   Total Fleet    4060.00         Buses          2025-26
+        MTC             Fleet Utilization      83.77       Percent          2025-26
+        MTC              Passenger Demand      34.00 Lakhs per day          2025-26
+Road Safety               Total Accidents    4104.00     Accidents             2025
+Road Safety                    Fatalities     500.00        People             2025
+
+5. STRATEGIC RECOMMENDATIONS
+-------------------------------------------------------
+               Area                                                                                Finding                                                                                             Recommendation Priority
+    Metro Ticketing                   QR Tickets contributes 43.96% of recorded ticket-channel passengers.       Monitor channel adoption and improve digital ticketing accessibility while maintaining alternatives.   Medium
+     Bus Operations                                           Latest recorded fleet utilization is 83.77%.                     Review underutilized routes, service frequency, fleet deployment and peak-hour demand.     High
+  Fleet Maintenance                                      Latest recorded annual breakdown indicator is 34.          Track breakdowns by vehicle age and maintenance history to identify preventive maintenance needs.     High
+        Road Safety                     Average annual accidents across the latest 5 recorded years: 4002.         Prioritize road-safety interventions using location-level crash, traffic-volume and severity data.     High
+Integrated Mobility Metro, bus and road safety datasets have different reporting frequencies and coverage. Create a unified mobility monitoring framework with consistent time periods and location-level indicators.     High
+
+6. ANALYTICAL LIMITATIONS
+-------------------------------------------------------
+- Metro records are monthly; MTC records are financial-year based.
+- Road safety records are annual.
+- The datasets do not establish causal relationships between transport modes and accidents.
+- Road safety recommendations need geographic and traffic exposure data for precise targeting.
+- Comparisons must respect each dataset's reporting period.
+- Findings describe the supplied datasets, not live operational conditions.

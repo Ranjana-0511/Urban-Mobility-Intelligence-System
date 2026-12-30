@@ -1,0 +1,4 @@
+Model,Target,Test Records,MAE,RMSE,Baseline MAE,Baseline RMSE,Better Than Baseline
+Metro Random Forest,Monthly Passenger Flow,8,219600.51284937258,272476.6099166244,611802.125,694206.9178210666,True
+MTC Linear Regression,Daily Passenger Demand (Lakhs),2,10.640999999999988,10.863216696724765,1.8500000000000014,2.0486336910243383,False
+Road Safety Random Forest,Annual Accident Total,5,2420.9450748677255,2566.8627920464464,575.6,785.7877576037947,False

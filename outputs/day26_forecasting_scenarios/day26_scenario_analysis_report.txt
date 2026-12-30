@@ -1,0 +1,45 @@
+
+DAY 26 - FORECASTING AND SCENARIO ANALYSIS
+==========================================
+
+FORECAST HORIZON:
+6 periods for each mobility domain.
+
+SCENARIO DEFINITIONS:
+Optimistic: Baseline growth + 2 percentage points.
+Baseline: Recent average growth.
+Conservative: Baseline growth - 2 percentage points.
+
+Growth rates are capped between -5% and +5% per period.
+
+METRO:
+Latest value: 9,639,066.00
+Recent growth: -1.49%
+
+MTC:
+Latest passenger demand: 34.00 lakh/day
+Recent growth: 4.07%
+
+ROAD SAFETY:
+Latest reported accidents: 4,104.00
+Recent growth: 5.96%
+
+IMPORTANT LIMITATIONS:
+1. These are assumption-driven scenarios, not guaranteed forecasts.
+2. The optimistic and conservative scenarios are not confidence intervals.
+3. MTC has only six annual observations.
+4. Metro has limited monthly history.
+5. Road accident reporting discrepancies remain in source data.
+6. Policy changes, service expansions, infrastructure and external
+   events can change actual mobility outcomes.
+
+BUSINESS USE:
+Metro: Capacity and passenger-flow planning.
+MTC: Fleet and service-demand planning.
+Road safety: Safety intervention and monitoring priorities.
+
+All forecast values should be reviewed against new actual data
+before operational decisions are made.
+
+OUTPUT DIRECTORY:
+C:\Users\Admin\Documents\agentic AI\Urban-Mobility-Intelligence-System\outputs\day26_forecasting_scenarios

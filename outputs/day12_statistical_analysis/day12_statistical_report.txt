@@ -1,0 +1,41 @@
+======================================================================
+CHENNAI URBAN MOBILITY - DAY 12 STATISTICAL REPORT
+======================================================================
+
+METRO STATISTICS
+--------------------------------------------------
+Mean: 8854705.385
+Median: 8759588.000
+Standard_Deviation: 784071.151
+Variance: 614767570327.927
+Minimum: 6719510.000
+Maximum: 10468732.000
+Skewness: -0.383
+Kurtosis: 0.667
+
+MTC CORRELATION ANALYSIS
+--------------------------------------------------
+Pearson correlation matrix generated from annual MTC indicators.
+Interpret correlations cautiously because the dataset contains only six financial years.
+
+ROAD SAFETY STATISTICS
+--------------------------------------------------
+Total_Accidents: mean = 5903.18, median = 5184.50
+Fatal_Accidents: mean = 822.29, median = 735.00
+Fatal_Killed: mean = 852.29, median = 805.00
+Grievous_Injury_Accidents: mean = 1352.71, median = 1220.50
+Minor_Injury_Accidents: mean = 3227.07, median = 3389.00
+Non_Injury_Accidents: mean = 500.93, median = 367.00
+
+STATISTICAL TREND TESTS
+--------------------------------------------------
+Metro Passenger Flow: Increasing; R-squared = 0.592; p-value = 0.0000
+Road Total Accidents: Increasing; R-squared = 0.002; p-value = 0.8251
+Road Fatalities: Increasing; R-squared = 0.052; p-value = 0.2451
+
+INTERPRETATION NOTES
+--------------------------------------------------
+Correlation does not establish causation.
+MTC correlation and significance tests are exploratory due to the small sample size.
+Trend tests assume a linear relationship over the observed records.
+Statistical significance does not necessarily imply practical importance.

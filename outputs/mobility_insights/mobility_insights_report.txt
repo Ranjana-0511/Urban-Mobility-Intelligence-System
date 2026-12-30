@@ -1,0 +1,61 @@
+CHENNAI URBAN MOBILITY INTELLIGENCE
+=======================================================
+
+DATASET COVERAGE
+-------------------------------------------------------
+Metro: 2023-04-01 00:00:00 to 2026-06-01 00:00:00
+MTC: 2020-21 to 2025-26
+Road Crashes: 1998 to 2025
+
+KEY PERFORMANCE INDICATORS
+-------------------------------------------------------
+
+Monthly Metro Passenger Flow
+Latest: 9639066.0 (2026-06-01)
+Previous: 6719510.0 (2023-04-01)
+Change: 2919556.0
+Percentage change: 43.45%
+
+Total Bus Fleet
+Latest: 4060.0 (2025-26)
+Previous: 3476.0 (2020-21)
+Change: 584.0
+Percentage change: 16.8%
+
+Fleet Utilization
+Latest: 83.77 (2025-26)
+Previous: 40.08 (2020-21)
+Change: 43.69
+Percentage change: 109.01%
+
+Passengers Per Day (Lakhs)
+Latest: 34.0 (2025-26)
+Previous: 11.32 (2020-21)
+Change: 22.68
+Percentage change: 200.35%
+
+Bus Breakdowns
+Latest: 34.0 (2025-26)
+Previous: 49.0 (2020-21)
+Change: -15.0
+Percentage change: -30.61%
+
+Total Road Accidents
+Latest: 4104.0 (2025)
+Previous: 5203.0 (1998)
+Change: -1099.0
+Percentage change: -21.12%
+
+Fatal Accidents
+Latest: 493.0 (2025)
+Previous: 561.0 (1998)
+Change: -68.0
+Percentage change: -12.12%
+
+Road Accident Fatalities
+Latest: 500.0 (2025)
+Previous: 724.0 (1998)
+Change: -224.0
+Percentage change: -30.94%
+
+Note: These are first-versus-last observation comparisons, not causal relationships.

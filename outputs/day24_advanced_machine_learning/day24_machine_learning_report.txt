@@ -1,0 +1,20 @@
+DAY 24 - ADVANCED MACHINE LEARNING REPORT
+=======================================================
+
+Evaluation uses chronological holdout splits.
+Models are experimental and are not production-ready.
+Small datasets require additional validation.
+
+     Domain             Model  Training_Records  Testing_Records           MAE          RMSE         R2
+      Metro Linear Regression                31                8 122680.175073 159503.633770   0.815400
+      Metro     Random Forest                31                8 317370.825346 383400.725807  -0.066585
+      Metro       Extra Trees                31                8 316415.984944 385287.220952  -0.077107
+      Metro Gradient Boosting                31                8 339278.713592 415287.650618  -0.251375
+    MTC Bus Linear Regression                 4                2      0.528582      0.630139   0.999866
+    MTC Bus     Random Forest                 4                2    156.819625    163.962293  -8.076157
+    MTC Bus       Extra Trees                 4                2     61.961303     73.572548  -0.827451
+    MTC Bus Gradient Boosting                 4                2     49.771894     49.771897   0.163661
+Road Safety Linear Regression                22                6    170.881438    184.185127   0.879037
+Road Safety     Random Forest                22                6   2208.916690   2256.738764 -17.159620
+Road Safety       Extra Trees                22                6   1925.442399   1972.275350 -12.870089
+Road Safety Gradient Boosting                22                6   1592.788649   1657.830405  -8.799961

@@ -1,0 +1,50 @@
+
+=================================================================
+DAY 15 - CHENNAI GEOSPATIAL VISUALIZATION REPORT
+=================================================================
+
+1. DATA COVERAGE
+-----------------------------------------------------------------
+Total GeoJSON features: 16
+Total spatial records: 16
+Identified GCC zones: 15
+Unidentified boundaries: 1
+
+2. REGIONAL GEOGRAPHIC SUMMARY
+-----------------------------------------------------------------
+ Region  Zone_Count  Total_Area_Sq_Km  Average_Zone_Area_Sq_Km  Largest_Zone_Area_Sq_Km  Smallest_Zone_Area_Sq_Km  Area_Share_Percent
+Central           5          128.3855                  25.6771                  38.4834                   17.1129               29.72
+  North           5          141.7908                  28.3582                  40.1007                   20.8545               32.82
+  South           5          161.8004                  32.3601                  42.5856                   20.2440               37.46
+
+3. LARGEST GCC ZONES
+-----------------------------------------------------------------
+ Area_Rank       Zone_Name  Region  Area_Sq_Km
+         1 SHOZHANGANALLUR   South     42.5856
+         2           ADYAR   South     40.3645
+         3          MANALI   North     40.1007
+         4        AMBATTUR Central     38.4834
+         5       PERUNKUDI   South     35.8363
+
+4. VISUALIZATION OUTPUTS
+-----------------------------------------------------------------
+Interactive zone map: chennai_advanced_zone_map.html
+Interactive regional chart: interactive_region_area.html
+Interactive zone ranking: interactive_zone_area_ranking.html
+Static regional chart: day15_regional_area_comparison.png
+
+5. DATA LIMITATIONS
+-----------------------------------------------------------------
+The source contains 15 named GCC zones and one unnamed polygon.
+The unnamed polygon is retained as an unidentified boundary.
+
+The current datasets do not provide zone-level metro ridership
+or road-crash measurements. Therefore, no zone-level mobility
+or accident hotspot conclusions are made.
+
+Geographic area comparisons describe boundary coverage only.
+They do not measure population, transport demand or service quality.
+
+=================================================================
+DAY 15 COMPLETED
+=================================================================

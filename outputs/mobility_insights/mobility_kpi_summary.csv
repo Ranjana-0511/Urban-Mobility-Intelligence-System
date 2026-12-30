@@ -1,0 +1,9 @@
+Category,KPI,Latest_Period,Latest_Value,Previous_Period,Previous_Value,Absolute_Change,Percentage_Change
+Metro,Monthly Metro Passenger Flow,2026-06-01,9639066.0,2023-04-01,6719510.0,2919556.0,43.45
+MTC Bus,Total Bus Fleet,2025-26,4060.0,2020-21,3476.0,584.0,16.8
+MTC Bus,Fleet Utilization,2025-26,83.77,2020-21,40.08,43.69,109.01
+MTC Bus,Passengers Per Day (Lakhs),2025-26,34.0,2020-21,11.32,22.68,200.35
+MTC Bus,Bus Breakdowns,2025-26,34.0,2020-21,49.0,-15.0,-30.61
+Road Safety,Total Road Accidents,2025,4104.0,1998,5203.0,-1099.0,-21.12
+Road Safety,Fatal Accidents,2025,493.0,1998,561.0,-68.0,-12.12
+Road Safety,Road Accident Fatalities,2025,500.0,1998,724.0,-224.0,-30.94

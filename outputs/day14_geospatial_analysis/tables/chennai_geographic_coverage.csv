@@ -1,0 +1,2 @@
+Number_Of_Zones,Sum_Of_Individual_Zone_Areas_Sq_Km,Combined_Geographic_Area_Sq_Km,Area_Overlap_Difference_Sq_Km,Overall_Geometry_Valid,Bounding_Box_Min_Longitude,Bounding_Box_Min_Latitude,Bounding_Box_Max_Longitude,Bounding_Box_Max_Latitude
+16,437.8924,437.884,0.0084,True,80.134095,12.852095,80.331494,13.235049

@@ -1,0 +1,36 @@
+
+DAY 25 - MODEL EXPLAINABILITY REPORT
+====================================
+
+MODEL:
+Metro Random Forest Regressor
+
+EVALUATION:
+Training records: 28
+Testing records: 8
+MAE: 326414.48
+RMSE: 434563.56
+
+TOP BUILT-IN FEATURE:
+Previous_Value
+Importance: 0.7349
+
+INTERPRETATION:
+Feature importance describes how the trained model
+used its inputs. It does not establish causation.
+
+Permutation importance measures the effect of shuffling
+each feature on holdout performance. With a small holdout
+set and correlated lag variables, interpret it cautiously.
+
+The Metro model improved over the persistence baseline
+in the previous chronological evaluation, but more
+historical data and rolling-origin validation are needed.
+
+MTC and Road Safety machine-learning models did not
+outperform their persistence baselines. Their feature
+importance should not be presented as validated predictive
+drivers.
+
+OUTPUTS:
+C:\Users\Admin\Documents\agentic AI\Urban-Mobility-Intelligence-System\outputs\day25_model_explainability

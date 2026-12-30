@@ -1,0 +1,28 @@
+
+DAY 23 - ADVANCED MOBILITY FEATURE ENGINEERING REPORT
+
+METRO
+Source records: 39
+Features created: lag values, growth, rolling averages,
+calendar attributes and seasonal categories.
+
+MTC BUS
+Source annual records: 6
+Features created: year-over-year changes, growth rates,
+passengers per bus and utilization-occupancy gap.
+
+ROAD SAFETY
+Source annual records: 28
+Features created: lag values, growth, fatality rates,
+injury shares and rolling averages.
+
+DATA QUALITY NOTES
+- Original source records are preserved.
+- Lag and growth features are naturally missing for
+  the earliest observations.
+- Missing source values are not treated as zero.
+- Road safety source discrepancies remain unchanged.
+- These features are analytical inputs, not causal claims.
+
+OUTPUT LOCATION:
+C:\Users\Admin\Documents\agentic AI\Urban-Mobility-Intelligence-System\outputs\day23_feature_engineering

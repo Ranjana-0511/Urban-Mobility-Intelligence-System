@@ -1,0 +1,58 @@
+CHENNAI URBAN MOBILITY INTELLIGENCE SYSTEM
+DAY 20 - FORECAST VALIDATION AND RELIABILITY REPORT
+===========================================================================
+
+1. MODEL PERFORMANCE
+--------------------------------------------------
+             Dataset  Model MAE  Model RMSE  Baseline MAE  Baseline RMSE  Test Records        Selected Method  MAE Improvement  RMSE Improvement  MAE Improvement Percent  Model Beats Baseline
+     Metro Ridership 219600.513  272476.610    611802.125     694206.918             8 Machine Learning Model       392201.612        421730.308                64.105958                  True
+MTC Passenger Demand     10.641      10.863         1.850          2.049             2               Baseline           -8.791            -8.814              -475.189189                 False
+         Road Safety   2420.945    2566.863       575.600        785.788             5               Baseline        -1845.345         -1781.075              -320.595031                 False
+
+2. SELECTED FORECAST METHODS
+--------------------------------------------------
+    Dataset  Forecast Periods Selected Method  Forecast Average  Forecast Minimum  Forecast Maximum       Unit
+      Metro                 6   Random Forest       9992744.898       9983166.557      10007452.449 Passengers
+        MTC                 2        Baseline            34.000            34.000            34.000      Lakhs
+Road Safety                 3        Baseline          4104.000          4104.000          4104.000  Accidents
+
+3. FORECAST QUALITY
+--------------------------------------------------
+    Dataset  Forecast Records  Minimum Forecast  Maximum Forecast  Average Forecast  Non Negative  No Missing Values  Constant Forecast Selected Method       Unit
+      Metro                 6       9983166.557      10007452.449       9992744.898          True               True              False   Random Forest Passengers
+        MTC                 2            34.000            34.000            34.000          True               True               True        Baseline      Lakhs
+Road Safety                 3          4104.000          4104.000          4104.000          True               True               True        Baseline  Accidents
+
+4. MODEL RELIABILITY
+--------------------------------------------------
+             Dataset  Historical Records  Test Records      Sample Assessment                                 Model Assessment        Selected Method                                    Reliability Limitation                     Confidence Status
+     Metro Ridership                  39             8 Very small test sample Machine learning model outperformed the baseline Machine Learning Model Only 39 monthly observations; 8 records used for testing. Experimental - More Validation Needed
+MTC Passenger Demand                   6             2 Very small test sample Baseline outperformed the machine learning model               Baseline   Only 6 annual observations; 2 records used for testing. Experimental - More Validation Needed
+         Road Safety                  28             5 Very small test sample Baseline outperformed the machine learning model               Baseline  Only 28 annual observations; 5 records used for testing. Experimental - More Validation Needed
+
+5. KEY ANALYTICAL FINDINGS
+--------------------------------------------------
+- Metro Random Forest outperformed its seasonal baseline.
+- MTC Linear Regression did not outperform its baseline.
+- Road Safety Random Forest did not outperform its baseline.
+- Baseline models were retained where they performed better.
+- All three forecasting tasks have limited test samples.
+
+6. IMPORTANT LIMITATIONS
+--------------------------------------------------
+- Forecasts are experimental estimates, not guarantees.
+- Small datasets limit the strength of model conclusions.
+- No prediction intervals have been calculated.
+- No independent external validation dataset is available.
+- Forecast stability does not establish forecast accuracy.
+- Future policies and external events are not incorporated.
+
+7. RECOMMENDATIONS
+--------------------------------------------------
+- Collect more monthly and annual observations.
+- Continue comparing ML models against simple baselines.
+- Perform rolling-origin time-series backtesting.
+- Investigate external factors affecting mobility demand.
+- Re-evaluate models when new observations become available.
+
+END OF DAY 20 REPORT

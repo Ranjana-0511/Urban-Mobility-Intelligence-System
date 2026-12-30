@@ -1,0 +1,4 @@
+Dataset,Forecast Records,Minimum Forecast,Maximum Forecast,Average Forecast,Non Negative,No Missing Values,Constant Forecast,Selected Method,Unit
+Metro,6,9983166.557,10007452.449,9992744.898,True,True,False,Random Forest,Passengers
+MTC,2,34.0,34.0,34.0,True,True,True,Baseline,Lakhs
+Road Safety,3,4104.0,4104.0,4104.0,True,True,True,Baseline,Accidents

@@ -1,0 +1,68 @@
+======================================================================
+CHENNAI URBAN MOBILITY - DAY 17 KPI FRAMEWORK REPORT
+======================================================================
+
+1. INTEGRATED DATA COVERAGE
+-------------------------------------------------------
+Metro monthly records: 39
+MTC financial-year records: 6
+Road safety annual records: 28
+GCC geographic features: 16
+
+2. METRO PERFORMANCE
+-------------------------------------------------------
+Average monthly passenger flow: 8,854,705
+Latest monthly passenger flow: 9,639,066
+Latest reporting month: June 2026
+
+3. MTC BUS PERFORMANCE
+-------------------------------------------------------
+Latest financial year: 2025-26
+% OF FLEET UTILIZATION: 83.77 Percent
+% OF OCCUPANCY: 77.34 Percent
+TOTAL FLEET: 4,060.00 Buses
+PASSENGER/DAY (IN LAKHS): 34.00 Lakhs per day
+BREAKDOWNS: 34.00 Breakdowns
+AVERAGE AGE OF BUS: 5.07 Years
+KM EFFICIENCY %: 87.77 Percent
+
+4. ROAD SAFETY
+-------------------------------------------------------
+Latest calendar year: 2025
+Total accidents: 4,104
+Fatalities: 500
+
+5. GEOGRAPHIC COVERAGE
+-------------------------------------------------------
+Total geographic features: 16
+Identified GCC zones: 15
+Unidentified boundaries: 1
+
+6. ANALYTICAL INTERPRETATION
+-------------------------------------------------------
+- Metro KPIs are measured monthly.
+- MTC KPIs are measured by financial year.
+- Road safety KPIs are measured by calendar year.
+- GCC geographic indicators describe spatial coverage.
+- These measures should not be directly summed or compared
+  without aligning their reporting periods and definitions.
+- No zone-level passenger or accident figures were fabricated.
+
+7. DATA LIMITATIONS
+-------------------------------------------------------
+- Metro and road safety datasets contain source validation issues.
+- The 2013 and 2015 road safety discrepancies remain documented.
+- The GCC source contains one unidentified geographic boundary.
+- The KPI scorecard preserves the source reporting periods.
+
+8. OUTPUTS
+-------------------------------------------------------
+KPI definition catalogue
+Metro, MTC, road safety and GCC KPI summaries
+Integrated mobility KPI scorecard
+Mobility data coverage summary
+Three KPI visualizations
+
+======================================================================
+DAY 17 KPI FRAMEWORK COMPLETED
+======================================================================

@@ -1,0 +1,9 @@
+View,Records,Columns,Export_File
+vw_metro_monthly_growth,39,10,vw_metro_monthly_growth.csv
+vw_metro_channel_contribution,3,3,vw_metro_channel_contribution.csv
+vw_metro_yearly_performance,4,6,vw_metro_yearly_performance.csv
+vw_mtc_operational_performance,6,9,vw_mtc_operational_performance.csv
+vw_mtc_yearly_comparison,6,10,vw_mtc_yearly_comparison.csv
+vw_road_safety_trends,28,12,vw_road_safety_trends.csv
+vw_road_safety_severity,4,3,vw_road_safety_severity.csv
+vw_road_safety_data_quality,2,7,vw_road_safety_data_quality.csv

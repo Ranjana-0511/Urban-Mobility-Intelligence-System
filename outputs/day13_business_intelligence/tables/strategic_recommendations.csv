@@ -1,0 +1,6 @@
+Area,Finding,Recommendation,Priority
+Metro Ticketing,QR Tickets contributes 43.96% of recorded ticket-channel passengers.,Monitor channel adoption and improve digital ticketing accessibility while maintaining alternatives.,Medium
+Bus Operations,Latest recorded fleet utilization is 83.77%.,"Review underutilized routes, service frequency, fleet deployment and peak-hour demand.",High
+Fleet Maintenance,Latest recorded annual breakdown indicator is 34.,Track breakdowns by vehicle age and maintenance history to identify preventive maintenance needs.,High
+Road Safety,Average annual accidents across the latest 5 recorded years: 4002.,"Prioritize road-safety interventions using location-level crash, traffic-volume and severity data.",High
+Integrated Mobility,"Metro, bus and road safety datasets have different reporting frequencies and coverage.",Create a unified mobility monitoring framework with consistent time periods and location-level indicators.,High

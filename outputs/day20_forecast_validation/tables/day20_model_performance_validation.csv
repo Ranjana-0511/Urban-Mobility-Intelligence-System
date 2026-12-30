@@ -1,0 +1,4 @@
+Dataset,Model MAE,Model RMSE,Baseline MAE,Baseline RMSE,Test Records,Selected Method,MAE Improvement,RMSE Improvement,MAE Improvement Percent,Model Beats Baseline
+Metro Ridership,219600.513,272476.61,611802.125,694206.918,8,Machine Learning Model,392201.61199999996,421730.30799999996,64.10595778823095,True
+MTC Passenger Demand,10.641,10.863,1.85,2.049,2,Baseline,-8.791,-8.814,-475.18918918918916,False
+Road Safety,2420.945,2566.863,575.6,785.788,5,Baseline,-1845.3450000000003,-1781.0749999999998,-320.5950312717165,False

@@ -1,0 +1,13 @@
+Domain,KPI_Name,Definition,Unit,Reporting_Grain,Interpretation_Guidance
+Metro,Monthly Passenger Flow,Total recorded metro passenger flow in a month,Passengers,Monthly,Higher ridership indicates greater recorded usage.
+Metro,QR Ticket Contribution,QR ticket passengers divided by total recorded ticket-channel passengers,Percent,Full available dataset,Measures the contribution of QR ticketing.
+Metro,NCMC Contribution,NCMC passengers divided by total recorded ticket-channel passengers,Percent,Full available dataset,Measures the contribution of NCMC ticketing.
+MTC,Total Fleet,Number of buses in the reported fleet,Buses,Financial year,Tracks the reported bus fleet size.
+MTC,Fleet Utilization,Reported percentage of fleet utilization,Percent,Financial year,Higher utilization indicates more of the fleet is deployed.
+MTC,Occupancy,Reported bus occupancy percentage,Percent,Financial year,Indicates the reported level of passenger occupancy.
+MTC,Passenger Demand,Reported average passengers per day,Lakhs per day,Financial year,Tracks reported daily passenger demand.
+MTC,Breakdowns,Reported annual bus breakdown indicator,Breakdowns,Financial year,Lower values generally indicate fewer reported breakdowns.
+Road Safety,Total Accidents,Reported annual total road accidents,Accidents,Calendar year,Tracks reported road accident volume.
+Road Safety,Fatalities,Reported annual persons killed in road accidents,People,Calendar year,Tracks the reported human impact of road accidents.
+GCC Geography,Identified GCC Zones,Number of geographic features with identified zone metadata,Zones,Geographic reference,Describes the identified geographic coverage.
+GCC Geography,Unidentified Boundaries,Number of geographic features without identified zone metadata,Features,Geographic reference,Highlights boundaries requiring source verification.

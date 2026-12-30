@@ -1,0 +1,17 @@
+Zone_Name,Zone_Number,Region,Area_Sq_Km,Geometry_Type,Geometry_Available,Is_Identified
+MANALI,II,North,40.1007,Polygon,True,True
+MADHAVARAM,III,North,33.638,Polygon,True,True
+TONDIARPET,ZONE - IV,North,20.8545,Polygon,True,True
+TEYNAMPET,IX,Central,25.1936,Polygon,True,True
+ROYAPURAM,V,North,21.8151,Polygon,True,True
+THIRU-VIKA-NAGAR,VI,Central,17.1129,Polygon,True,True
+AMBATTUR,VII,Central,38.4834,Polygon,True,True
+ANNA NAGAR,VIII,Central,25.2888,Polygon,True,True
+KODAMBAKKAM,X,Central,22.3068,Polygon,True,True
+VALASARVAKKAM,XI,South,22.77,Polygon,True,True
+ALANDUR,XII,South,20.244,Polygon,True,True
+ADYAR,XIII,South,40.3645,Polygon,True,True
+PERUNKUDI,XIV,South,35.8363,Polygon,True,True
+THIRUVOTTRIYUR,I,North,25.3825,Polygon,True,True
+SHOZHANGANALLUR,XV,South,42.5856,Polygon,True,True
+Unidentified boundary,Unknown,Unknown,5.9157,Polygon,True,False

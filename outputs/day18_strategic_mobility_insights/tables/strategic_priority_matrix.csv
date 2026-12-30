@@ -1,0 +1,6 @@
+Priority,Area,Action,Reason
+High,Road Safety,Improve location-level crash and severity monitoring.,Annual city-level totals do not reveal high-risk locations.
+High,MTC Operations,Review fleet deployment and preventive maintenance.,Utilization and breakdown trends are important operational indicators.
+Medium,Metro Planning,Monitor passenger growth and peak-period capacity.,Monthly passenger flow provides a demand-monitoring baseline.
+Medium,Integrated Data,Standardize time and geographic reference fields.,Different reporting grains currently limit direct comparisons.
+Medium,Ticketing,Monitor digital ticket channel contribution.,Ticket channel trends can inform passenger access and adoption.

@@ -1,0 +1,36 @@
+CHENNAI URBAN MOBILITY - PREDICTIVE ANALYTICS
+============================================================
+
+MODEL EVALUATION
+                    Model                         Target  Test Records           MAE          RMSE  Baseline MAE  Baseline RMSE  Better Than Baseline
+      Metro Random Forest         Monthly Passenger Flow             8 219600.512849 272476.609917    611802.125  694206.917821                  True
+    MTC Linear Regression Daily Passenger Demand (Lakhs)             2     10.641000     10.863217         1.850       2.048634                 False
+Road Safety Random Forest          Annual Accident Total             5   2420.945075   2566.862792       575.600     785.787758                 False
+
+METRO SIX-MONTH FORECAST
+     Month  Forecast Passenger Flow
+2026-07-01             1.000353e+07
+2026-08-01             1.000745e+07
+2026-09-01             9.990570e+06
+2026-10-01             9.983167e+06
+2026-11-01             9.983167e+06
+2026-12-01             9.988581e+06
+
+MTC TWO-YEAR FORECAST
+Financial Year  Forecast Passenger Demand (Lakhs)
+       2026-27                             52.959
+       2027-28                             59.091
+
+ROAD SAFETY THREE-YEAR FORECAST
+ Year  Forecast Accidents
+ 2026         6637.200885
+ 2027         7311.326653
+ 2028         7760.523701
+
+IMPORTANT LIMITATIONS
+- Forecasts are experimental estimates, not guaranteed outcomes.
+- MTC has only six annual observations; its model is highly limited.
+- Metro and road models use historical lag-based features.
+- Model performance is evaluated on chronological holdout data.
+- Lower MAE than the baseline indicates better holdout performance.
+- Historical data quality and external factors can affect forecasts.

@@ -1,0 +1,30 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+.env.*
+
+# Datasets
+data/raw/
+data/processed/
+
+# Backup files
+dashboards/*backup*.py
+src/*backup*.py
+
+# Duplicate final-deliverables package
+outputs/day29_final_deliverables/
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db

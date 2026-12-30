@@ -1,0 +1,66 @@
+
+=================================================================
+DAY 16 - CHENNAI MOBILITY DATA INTEGRATION REPORT
+=================================================================
+
+1. INTEGRATED DATA DOMAINS
+-----------------------------------------------------------------
+       Domain              Analytical_Table                             Grain  Records Coverage_Start   Coverage_End Primary_Time_Key Geographic_Granularity
+        Metro         integrated_metro_fact              One record per month       39     2023-04-01     2026-06-01            Month             City-level
+          MTC           integrated_mtc_fact     One record per financial year        6        2020-21        2025-26   Financial_Year             City-level
+  Road Safety   integrated_road_safety_fact      One record per calendar year       28           1998           2025             Year             City-level
+GCC Geography integrated_gcc_zone_dimension One record per geographic feature       16 Not applicable Not applicable        Zone_Name             Zone-level
+
+2. INTEGRATION RECORDS
+-----------------------------------------------------------------
+Metro monthly records:       39
+MTC annual records:          6
+Road safety annual records:  28
+GCC geographic features:     16
+Total integrated records:    89
+
+3. GEOGRAPHIC COVERAGE
+-----------------------------------------------------------------
+Identified GCC zones:        15
+Unidentified boundaries:     1
+
+4. DATA QUALITY
+-----------------------------------------------------------------
+Total validation checks: 14
+Passed checks:           11
+Review checks:           3
+
+       Domain                              Check Status                                               Details
+        Metro          Monthly date completeness   PASS                                       Valid dates: 39
+        Metro             Unique monthly records   PASS                                   Duplicate months: 0
+        Metro        Passenger flow non-negative   PASS                         Passenger flow values checked
+        Metro        Source component validation REVIEW Checks original channel totals against passenger flow
+          MTC Unique indicator-year combinations   PASS                             Duplicate combinations: 0
+          MTC        No missing indicator values   PASS                                     Missing values: 0
+          MTC          Annual pivot record count   PASS                                     Annual records: 6
+  Road Safety              Unique annual records   PASS                                    Duplicate years: 0
+  Road Safety                   No missing years   PASS                                       Valid years: 28
+  Road Safety     Accident component consistency REVIEW                      Source validation flags retained
+  Road Safety       Person component consistency REVIEW                      Source validation flags retained
+GCC Geography       GeoJSON feature completeness   PASS                                 Features retained: 16
+GCC Geography           Identified zone metadata   PASS                                  Identified zones: 15
+GCC Geography     Unidentified boundary retained   PASS                              Unidentified features: 1
+
+5. DATA INTEGRATION DESIGN
+-----------------------------------------------------------------
+The four analytical domains retain their original reporting grain.
+
+Metro: monthly
+MTC: financial-year
+Road safety: calendar-year
+GCC geography: zone-level
+
+No unsupported zone-level ridership or road-safety values were
+created. Different time periods and geographic granularities
+remain separate to avoid misleading joins.
+
+Original road-safety validation flags are retained.
+
+=================================================================
+DAY 16 INTEGRATION COMPLETED
+=================================================================

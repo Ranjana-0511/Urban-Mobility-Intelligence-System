@@ -1,0 +1,5 @@
+Domain,Records,Reporting_Grain,Coverage_Start,Coverage_End,Geographic_Granularity
+Metro,39,Monthly,2023-04,2026-06,City-level
+MTC,6,Financial year,2020-21,2025-26,City-level
+Road Safety,28,Calendar year,1998,2025,City-level
+GCC Geography,16,Geographic feature,Not applicable,Not applicable,Zone-level

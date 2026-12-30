@@ -1,0 +1,21 @@
+CHENNAI URBAN MOBILITY INTELLIGENCE SYSTEM
+DAY 5 - INTEGRATED ANALYTICS REPORT
+============================================================
+
+METRO ANALYSIS
+----------------------------------------
+Total recorded passenger flow: 345,333,510
+Highest ridership month: July 2025
+Highest monthly ridership: 10,468,732
+
+MTC ANALYSIS
+----------------------------------------
+Fleet: 3,476 (2020-21) to 4,060 (2025-26)
+Latest daily passenger demand: 34.0 lakhs
+Latest fleet utilization: 83.77%
+
+ROAD SAFETY ANALYSIS
+----------------------------------------
+Highest accident year: 2013
+Highest accident count: 9,710
+Validation issue years: 2013, 2015

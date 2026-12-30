@@ -1,0 +1,15 @@
+Domain,Check,Status,Details
+Metro,Monthly date completeness,PASS,Valid dates: 39
+Metro,Unique monthly records,PASS,Duplicate months: 0
+Metro,Passenger flow non-negative,PASS,Passenger flow values checked
+Metro,Source component validation,REVIEW,Checks original channel totals against passenger flow
+MTC,Unique indicator-year combinations,PASS,Duplicate combinations: 0
+MTC,No missing indicator values,PASS,Missing values: 0
+MTC,Annual pivot record count,PASS,Annual records: 6
+Road Safety,Unique annual records,PASS,Duplicate years: 0
+Road Safety,No missing years,PASS,Valid years: 28
+Road Safety,Accident component consistency,REVIEW,Source validation flags retained
+Road Safety,Person component consistency,REVIEW,Source validation flags retained
+GCC Geography,GeoJSON feature completeness,PASS,Features retained: 16
+GCC Geography,Identified zone metadata,PASS,Identified zones: 15
+GCC Geography,Unidentified boundary retained,PASS,Unidentified features: 1

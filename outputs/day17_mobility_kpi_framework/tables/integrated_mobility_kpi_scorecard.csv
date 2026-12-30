@@ -1,0 +1,16 @@
+Domain,KPI,Value,Unit,Reporting_Period,Source_Table
+Metro,Average Monthly Passenger Flow,8854705.384615384,Passengers,Apr 2023 - Jun 2026,integrated_metro_fact
+Metro,Latest Monthly Passenger Flow,9639066.0,Passengers,Jun 2026,integrated_metro_fact
+Metro,Peak Monthly Passenger Flow,10468732.0,Passengers,Jul 2025,integrated_metro_fact
+MTC,% OF FLEET UTILIZATION,83.77,Percent,2025-26,integrated_mtc_fact
+MTC,% OF OCCUPANCY,77.34,Percent,2025-26,integrated_mtc_fact
+MTC,TOTAL FLEET,4060.0,Buses,2025-26,integrated_mtc_fact
+MTC,PASSENGER/DAY (IN LAKHS),34.0,Lakhs per day,2025-26,integrated_mtc_fact
+MTC,BREAKDOWNS,34.0,Breakdowns,2025-26,integrated_mtc_fact
+MTC,AVERAGE AGE OF BUS,5.07,Years,2025-26,integrated_mtc_fact
+MTC,KM EFFICIENCY %,87.77,Percent,2025-26,integrated_mtc_fact
+Road Safety,Total Accidents,4104.0,Accidents,2025,integrated_road_safety_fact
+Road Safety,Fatalities,500.0,People,2025,integrated_road_safety_fact
+GCC Geography,Total Geographic Features,16.0,Features,Geographic reference,integrated_gcc_zone_dimension
+GCC Geography,Identified GCC Zones,15.0,Zones,Geographic reference,integrated_gcc_zone_dimension
+GCC Geography,Unidentified Boundaries,1.0,Features,Geographic reference,integrated_gcc_zone_dimension

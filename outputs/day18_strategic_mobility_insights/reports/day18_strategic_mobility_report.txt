@@ -1,0 +1,111 @@
+========================================================================
+CHENNAI URBAN MOBILITY
+DAY 18 - STRATEGIC MOBILITY INSIGHTS REPORT
+========================================================================
+
+1. METRO DEMAND INSIGHTS
+-------------------------------------------------------
+Records analysed: 39 monthly records
+Latest month: June 2026
+Latest passenger flow: 9,639,066
+Average monthly passenger flow: 8,854,705
+Peak month: July 2025
+Peak passenger flow: 10,468,732
+Latest month-on-month growth: 7.52%
+
+2. MTC OPERATIONAL INSIGHTS
+-------------------------------------------------------
+Latest financial year: 2025-26
+Fleet: 4,060 buses
+Fleet utilization: 83.77%
+Occupancy: 77.34%
+Passenger demand: 34.00 lakh per day
+Breakdowns: 34
+Average bus age: 5.07 years
+KM efficiency: 87.77%
+
+3. ROAD SAFETY INSIGHTS
+-------------------------------------------------------
+Latest calendar year: 2025
+Latest total accidents: 4,104
+Latest fatalities: 500
+Peak accident year: 2013
+Peak fatality year: 2012
+
+4. STRATEGIC FINDINGS
+-------------------------------------------------------
+1. Metro - Monthly Demand
+   Finding: Passenger flow increased by 7.52% from the previous month.
+   Implication: Monthly demand changes can affect train capacity and service planning.
+   Recommendation: Review peak-hour demand and adjust service frequency using station-level data.
+
+2. Metro - Demand Pattern
+   Finding: Highest recorded monthly passenger flow was 10,468,732 in Jul 2025.
+   Implication: The peak month provides a reference point for capacity planning.
+   Recommendation: Compare peak-month patterns with holidays, events and service availability.
+
+3. Metro - Ticketing Adoption
+   Finding: QR Tickets has the largest recorded channel contribution at 43.96%.
+   Implication: Ticketing channel mix can inform digital access and transaction planning.
+   Recommendation: Monitor channel adoption while preserving accessible alternatives for passengers.
+
+4. MTC - Fleet Utilization
+   Finding: Latest reported fleet utilization is 83.77% in FY 2025-26.
+   Implication: Fleet deployment is an important indicator of operational capacity.
+   Recommendation: Review route-level deployment and idle fleet patterns to improve utilization.
+
+5. MTC - Passenger Demand
+   Finding: Latest reported daily passenger demand is 34.00 lakh.
+   Implication: Passenger demand is relevant to route capacity and service scheduling.
+   Recommendation: Compare demand by route and time of day before changing service frequency.
+
+6. MTC - Fleet Maintenance
+   Finding: Latest reported annual breakdown indicator is 34.
+   Implication: Breakdown trends can help identify maintenance and reliability concerns.
+   Recommendation: Analyse breakdowns by vehicle age, depot and maintenance history.
+
+7. Road Safety - Annual Accident Trend
+   Finding: Reported accidents increased by 9.06% between 2024 and 2025.
+   Implication: Year-to-year changes can help identify emerging safety concerns.
+   Recommendation: Investigate location-level crash patterns and exposure before prioritizing interventions.
+
+8. Road Safety - Accident Severity
+   Finding: Minor Injury Accidents represent the largest recorded severity category at 54.67% of the summed category counts.
+   Implication: Severity composition helps describe the historical accident profile.
+   Recommendation: Use location-level severity and traffic exposure data to prioritize safety measures.
+
+9. Road Safety - Historical Peak
+   Finding: Highest recorded annual accidents occurred in 2013.
+   Implication: Historical peaks provide context for long-term safety monitoring.
+   Recommendation: Review historical interventions and changes in reporting or traffic exposure.
+
+10. Integrated Mobility - Network Planning
+   Finding: Metro, bus and road safety indicators describe different parts of the Chennai mobility system.
+   Implication: Coordinated planning can improve understanding of public transport demand and road safety needs.
+   Recommendation: Develop a common monitoring framework using aligned periods and consistent geographic identifiers.
+
+11. Integrated Mobility - Data Improvement
+   Finding: Current datasets do not provide consistent zone-level measurements for all mobility domains.
+   Implication: City-level totals cannot reliably identify which GCC zones have the highest mobility demand or crash exposure.
+   Recommendation: Collect station, route, depot and geocoded crash data for future zone-level analysis.
+
+5. PRIORITY ACTIONS
+-------------------------------------------------------
+High | Road Safety: Improve location-level crash and severity monitoring. Reason: Annual city-level totals do not reveal high-risk locations.
+High | MTC Operations: Review fleet deployment and preventive maintenance. Reason: Utilization and breakdown trends are important operational indicators.
+Medium | Metro Planning: Monitor passenger growth and peak-period capacity. Reason: Monthly passenger flow provides a demand-monitoring baseline.
+Medium | Integrated Data: Standardize time and geographic reference fields. Reason: Different reporting grains currently limit direct comparisons.
+Medium | Ticketing: Monitor digital ticket channel contribution. Reason: Ticket channel trends can inform passenger access and adoption.
+
+6. ANALYTICAL LIMITATIONS
+-------------------------------------------------------
+- Metro records are monthly; MTC records are financial-year based.
+- Road safety records are annual calendar-year observations.
+- City-level data cannot identify zone-level mobility patterns.
+- Road safety source discrepancies identified in earlier analysis remain unresolved and must not be silently corrected.
+- Historical trends are descriptive and do not prove causation.
+- Summed severity counts describe recorded categories and should not be interpreted as unique individuals.
+
+========================================================================
+DAY 18 STRATEGIC MOBILITY ANALYSIS COMPLETED
+========================================================================

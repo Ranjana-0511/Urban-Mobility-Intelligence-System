@@ -1,0 +1,5 @@
+Domain,Analytical_Table,Grain,Records,Coverage_Start,Coverage_End,Primary_Time_Key,Geographic_Granularity
+Metro,integrated_metro_fact,One record per month,39,2023-04-01,2026-06-01,Month,City-level
+MTC,integrated_mtc_fact,One record per financial year,6,2020-21,2025-26,Financial_Year,City-level
+Road Safety,integrated_road_safety_fact,One record per calendar year,28,1998,2025,Year,City-level
+GCC Geography,integrated_gcc_zone_dimension,One record per geographic feature,16,Not applicable,Not applicable,Zone_Name,Zone-level

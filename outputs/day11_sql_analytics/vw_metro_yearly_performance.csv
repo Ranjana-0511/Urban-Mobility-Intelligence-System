@@ -1,0 +1,5 @@
+Year,Recorded_Months,Average_Monthly_Flow,Total_Passenger_Flow,Previous_Year_Average,Yearly_Growth_Percent
+2023,9,7930074.0,71370670,,
+2024,12,8766670.0,105200039,7930074.0,10.55
+2025,12,9338104.0,112057251,8766670.0,6.52
+2026,6,9450925.0,56705550,9338104.0,1.21
